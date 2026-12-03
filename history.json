@@ -1,13 +1,8 @@
 {
-  "last_updated": "2026-12-02T10:24:49.768228",
+  "last_updated": "2026-12-03T14:44:58.166926",
   "products": {
     "Nintendo Switch OLED": {
       "history": [
-        {
-          "timestamp": "2026-09-23T16:25:46.242610",
-          "price": 607874.7737666,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-09-24T03:53:29.168327",
           "price": 608372.6308170999,
@@ -252,19 +247,24 @@
           "timestamp": "2026-11-30T07:06:10.991049",
           "price": 880112.44225,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-03T14:44:58.166926",
+          "price": 798477.76168776,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
-        "title": "Nintendo Switch Game Console - Black (HAC-001(-01) w/Blue & Red Joycon (Renewed)",
-        "price": 250.0,
+        "title": "Nintendo Switch with Neon Blue and Red Joy-Con (Renewed)",
+        "price": 232.11,
         "original_price": null,
         "currency": "USD",
-        "url": "https://www.amazon.com/-/es/Nintendo-Switch-Game-Console-HAC-001-Renewed/dp/B081XLG3JJ",
-        "image": "https://m.media-amazon.com/images/I/71qccaRKQVL._AC_UY218_.jpg",
+        "url": "https://www.amazon.com/-/es/Nintendo-Switch-Neon-Renewed-Modos-juego/dp/B0BS9Y9L2Y",
+        "image": "https://m.media-amazon.com/images/I/51fBMSbTG4L._AC_UY218_.jpg",
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 880112.44225
+        "price_cop": 798477.76168776
       }
     },
     "Sony WH-1000XM4": {
@@ -536,11 +536,6 @@
     "iPhone 15 128GB": {
       "history": [
         {
-          "timestamp": "2026-09-10T16:04:11.489689",
-          "price": 1553332.4524605202,
-          "store": "Amazon"
-        },
-        {
           "timestamp": "2026-09-12T03:49:59.486417",
           "price": 1506218.78961911,
           "store": "Amazon"
@@ -784,19 +779,24 @@
           "timestamp": "2026-11-30T07:06:10.991049",
           "price": 2953657.356191,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-03T14:44:58.166926",
+          "price": 1532522.76099384,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
-        "title": "iPhone 17e / 256GB / Negro (desbloqueado)",
-        "price": 839.0,
+        "title": "Apple iPhone 15, 128GB, negro - desbloqueado (renovado prémium)",
+        "price": 445.49,
         "original_price": null,
         "currency": "USD",
-        "url": "https://www.amazon.com/-/es/iPhone-17e-256GB-Negro-desbloqueado/dp/B0GTC42JHY",
-        "image": "https://m.media-amazon.com/images/I/61JeL1OSX4L._AC_UY218_.jpg",
+        "url": "https://www.amazon.com/-/es/Apple-iPhone-128GB-negro-desbloqueado/dp/B0CRJ13WM7",
+        "image": "https://m.media-amazon.com/images/I/51PtFHUPjBL._AC_UY218_.jpg",
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 2953657.356191
+        "price_cop": 1532522.76099384
       }
     }
   }
