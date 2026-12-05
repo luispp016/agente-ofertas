@@ -1,13 +1,8 @@
 {
-  "last_updated": "2026-12-05T06:48:06.994619",
+  "last_updated": "2026-12-05T20:04:25.217420",
   "products": {
     "Nintendo Switch OLED": {
       "history": [
-        {
-          "timestamp": "2026-09-30T17:47:36.584184",
-          "price": 606008.6177240701,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-10-03T04:30:33.204651",
           "price": 645759.2757157199,
@@ -252,28 +247,28 @@
           "timestamp": "2026-12-04T13:13:18.204327",
           "price": 884791.979085,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-05T20:04:25.217420",
+          "price": 653415.9922745,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
-        "title": "Nintendo Switch with Neon Blue and Red Joy-Con (Renewed)",
-        "price": 255.0,
+        "title": "Original Replacement OLED Black tablet Switch OLED Console (Bulk Packaging) (Renewed)",
+        "price": 188.5,
         "original_price": null,
         "currency": "USD",
-        "url": "https://www.amazon.com/-/es/Nintendo-Switch-Neon-Renewed-Modos-juego/dp/B0BS9Y9L2Y",
-        "image": "https://m.media-amazon.com/images/I/51fBMSbTG4L._AC_UY218_.jpg",
+        "url": "https://www.amazon.com/-/es/Original-Replacement-Switch-Console-Packaging-Nintendo/dp/B0CTS9Y21L",
+        "image": "https://m.media-amazon.com/images/I/41WBcw6JTCL._AC_UY218_.jpg",
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 884791.979085
+        "price_cop": 653415.9922745
       }
     },
     "Sony WH-1000XM4": {
       "history": [
-        {
-          "timestamp": "2026-09-14T04:05:22.622181",
-          "price": 586065.40067605,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-09-16T04:01:35.691719",
           "price": 462495.854278,
@@ -518,19 +513,24 @@
           "timestamp": "2026-12-04T13:13:18.204327",
           "price": 617619.499126,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-05T20:04:25.217420",
+          "price": 606584.95749663,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
-        "title": "Sony WH-CH720N Auriculares inalámbricos con cancelación de ruido",
-        "price": 178.0,
+        "title": "Sony WH-1000XM4 Auriculares inalámbricos con cancelación de ruido - Negro (renovado)",
+        "price": 174.99,
         "original_price": null,
         "currency": "USD",
-        "url": "https://www.amazon.com/-/es/Sony-WH-CH720N-Auriculares-inal%C3%A1mbricos-cancelaci%C3%B3n/dp/B0DY8TS92J",
-        "image": "https://m.media-amazon.com/images/I/61c3099gnFL._AC_UY218_.jpg",
+        "url": "https://www.amazon.com/-/es/Sony-WH-1000XM4-Auriculares-inal%C3%A1mbricos-cancelaci%C3%B3n/dp/B08HDKHSSN",
+        "image": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_UY218_.jpg",
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 617619.499126
+        "price_cop": 606584.95749663
       }
     },
     "iPhone 15 128GB": {
