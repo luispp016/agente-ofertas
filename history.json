@@ -1,13 +1,8 @@
 {
-  "last_updated": "2026-12-06T06:35:39.020428",
+  "last_updated": "2026-12-06T20:03:21.876623",
   "products": {
     "Nintendo Switch OLED": {
       "history": [
-        {
-          "timestamp": "2026-10-03T04:30:33.204651",
-          "price": 645759.2757157199,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-10-05T04:47:57.941033",
           "price": 562456.5281955401,
@@ -252,28 +247,28 @@
           "timestamp": "2026-12-05T20:04:25.217420",
           "price": 653415.9922745,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-06T20:03:21.876623",
+          "price": 866707.675,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
-        "title": "Original Replacement OLED Black tablet Switch OLED Console (Bulk Packaging) (Renewed)",
-        "price": 188.5,
+        "title": "Nintendo Switch Game Console - Black (HAC-001(-01) w/Blue & Red Joycon (Renewed)",
+        "price": 250.0,
         "original_price": null,
         "currency": "USD",
-        "url": "https://www.amazon.com/-/es/Original-Replacement-Switch-Console-Packaging-Nintendo/dp/B0CTS9Y21L",
-        "image": "https://m.media-amazon.com/images/I/41WBcw6JTCL._AC_UY218_.jpg",
+        "url": "https://www.amazon.com/-/es/Nintendo-Switch-Game-Console-HAC-001-Renewed/dp/B081XLG3JJ",
+        "image": "https://m.media-amazon.com/images/I/71qccaRKQVL._AC_UY218_.jpg",
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 653415.9922745
+        "price_cop": 866707.675
       }
     },
     "Sony WH-1000XM4": {
       "history": [
-        {
-          "timestamp": "2026-09-16T04:01:35.691719",
-          "price": 462495.854278,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-09-22T04:01:52.160484",
           "price": 507657.88587897,
@@ -518,6 +513,11 @@
           "timestamp": "2026-12-05T20:04:25.217420",
           "price": 606584.95749663,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-06T20:03:21.876623",
+          "price": 606660.704193,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
@@ -530,16 +530,11 @@
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 606584.95749663
+        "price_cop": 606660.704193
       }
     },
     "iPhone 15 128GB": {
       "history": [
-        {
-          "timestamp": "2026-09-12T15:15:12.369605",
-          "price": 1782448.4515543298,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-09-14T04:05:22.622181",
           "price": 1731631.1949219601,
@@ -784,19 +779,24 @@
           "timestamp": "2026-12-04T13:13:18.204327",
           "price": 2541296.05255547,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-06T20:03:21.876623",
+          "price": 1536152.68317,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
-        "title": "Apple - iPhone 17, versión de EE. UU., 256GB, eSIM, Sage - desbloqueado (reacondicionado)",
-        "price": 732.41,
+        "title": "Apple iPhone 15 Plus, 128 GB, rosado, desbloqueado (reacondicionado)",
+        "price": 443.1,
         "original_price": null,
         "currency": "USD",
-        "url": "https://www.amazon.com/-/es/Apple-iPhone-versi%C3%B3n-desbloqueado-reacondicionado/dp/B0FRKNSSJ1",
-        "image": "https://m.media-amazon.com/images/I/41lkRMwptFL._AC_UY218_.jpg",
+        "url": "https://www.amazon.com/-/es/Apple-iPhone-rosado-desbloqueado-reacondicionado/dp/B0CMSYHFCF",
+        "image": "https://m.media-amazon.com/images/I/61E3eOImi2L._AC_UY218_.jpg",
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 2541296.05255547
+        "price_cop": 1536152.68317
       }
     }
   }
