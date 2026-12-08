@@ -1,13 +1,8 @@
 {
-  "last_updated": "2026-12-07T07:05:02.846687",
+  "last_updated": "2026-12-08T01:34:52.639465",
   "products": {
     "Nintendo Switch OLED": {
       "history": [
-        {
-          "timestamp": "2026-10-05T20:22:46.425000",
-          "price": 645142.50172108,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-10-08T05:15:31.545144",
           "price": 511420.885268,
@@ -252,6 +247,11 @@
           "timestamp": "2026-12-07T07:05:02.846687",
           "price": 663246.3150143999,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-08T01:34:52.639465",
+          "price": 657556.26981876,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
@@ -264,16 +264,11 @@
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 663246.3150143999
+        "price_cop": 657556.26981876
       }
     },
     "Sony WH-1000XM4": {
       "history": [
-        {
-          "timestamp": "2026-09-23T16:25:46.242610",
-          "price": 473627.09406399995,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-09-24T03:53:29.168327",
           "price": 512416.6212394201,
@@ -518,28 +513,28 @@
           "timestamp": "2026-12-07T07:05:02.846687",
           "price": 493782.96513599996,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-08T01:34:52.639465",
+          "price": 612117.09573138,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
-        "title": "Sony ULT WEAR - Auriculares inalámbricos con cancelación de ruido, color",
-        "price": 139.95,
+        "title": "Sony WH-1000XM4 Auriculares inalámbricos con cancelación de ruido - Negro (renovado)",
+        "price": 174.99,
         "original_price": null,
         "currency": "USD",
-        "url": "https://www.amazon.com/-/es/Sony-ULT-WEAR-Auriculares-inal%C3%A1mbricos/dp/B0CWVX1GNX",
-        "image": "https://m.media-amazon.com/images/I/610DB8Cwm7L._AC_UY218_.jpg",
+        "url": "https://www.amazon.com/-/es/Sony-WH-1000XM4-Auriculares-inal%C3%A1mbricos-cancelaci%C3%B3n/dp/B08HDKHSSN",
+        "image": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_UY218_.jpg",
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 493782.96513599996
+        "price_cop": 612117.09573138
       }
     },
     "iPhone 15 128GB": {
       "history": [
-        {
-          "timestamp": "2026-09-16T04:01:35.691719",
-          "price": 1505346.4056993402,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-09-17T04:08:24.312300",
           "price": 1525834.9990847101,
@@ -784,19 +779,24 @@
           "timestamp": "2026-12-07T07:05:02.846687",
           "price": 1548350.9569152,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-08T01:34:52.639465",
+          "price": 1583270.1289784398,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
-        "title": "Apple iPhone 15 Plus, 128 GB, rosado, desbloqueado (reacondicionado)",
-        "price": 438.84,
+        "title": "Apple iPhone 15, 128GB, negro - desbloqueado (renovado prémium)",
+        "price": 452.62,
         "original_price": null,
         "currency": "USD",
-        "url": "https://www.amazon.com/-/es/Apple-iPhone-rosado-desbloqueado-reacondicionado/dp/B0CMSYHFCF",
-        "image": "https://m.media-amazon.com/images/I/61E3eOImi2L._AC_UY218_.jpg",
+        "url": "https://www.amazon.com/-/es/Apple-iPhone-128GB-negro-desbloqueado/dp/B0CRJ13WM7",
+        "image": "https://m.media-amazon.com/images/I/41xawTmtrjL._AC_UY218_.jpg",
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 1548350.9569152
+        "price_cop": 1583270.1289784398
       }
     }
   }
