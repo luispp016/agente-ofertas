@@ -1,13 +1,8 @@
 {
-  "last_updated": "2026-12-08T23:17:42.386131",
+  "last_updated": "2026-12-09T10:24:52.425590",
   "products": {
     "Nintendo Switch OLED": {
       "history": [
-        {
-          "timestamp": "2026-10-08T05:15:31.545144",
-          "price": 511420.885268,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-10-08T18:37:50.444194",
           "price": 582599.01986954,
@@ -252,28 +247,28 @@
           "timestamp": "2026-12-08T01:34:52.639465",
           "price": 657556.26981876,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-09T10:24:52.425590",
+          "price": 877152.3486871499,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
-        "title": "Original Replacement OLED Black tablet Switch OLED Console (Bulk Packaging) (Renewed)",
-        "price": 187.98,
+        "title": "Nintendo Switch with Neon Blue and Red Joy-Con (Renewed)",
+        "price": 249.95,
         "original_price": null,
         "currency": "USD",
-        "url": "https://www.amazon.com/-/es/Original-Replacement-Switch-Console-Packaging-Nintendo/dp/B0CTS9Y21L",
-        "image": "https://m.media-amazon.com/images/I/41WBcw6JTCL._AC_UY218_.jpg",
+        "url": "https://www.amazon.com/-/es/Nintendo-Switch-Neon-Renewed-Modos-juego/dp/B0BS9Y9L2Y",
+        "image": "https://m.media-amazon.com/images/I/51fBMSbTG4L._AC_UY218_.jpg",
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 657556.26981876
+        "price_cop": 877152.3486871499
       }
     },
     "Sony WH-1000XM4": {
       "history": [
-        {
-          "timestamp": "2026-09-24T03:53:29.168327",
-          "price": 512416.6212394201,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-09-29T17:52:13.355550",
           "price": 438850.20542939997,
@@ -518,28 +513,28 @@
           "timestamp": "2026-12-08T01:34:52.639465",
           "price": 612117.09573138,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-09T10:24:52.425590",
+          "price": 491128.11041714996,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
-        "title": "Sony WH-1000XM4 Auriculares inalámbricos con cancelación de ruido - Negro (renovado)",
-        "price": 174.99,
+        "title": "Sony ULT WEAR - Auriculares inalámbricos con cancelación de ruido, color",
+        "price": 139.95,
         "original_price": null,
         "currency": "USD",
-        "url": "https://www.amazon.com/-/es/Sony-WH-1000XM4-Auriculares-inal%C3%A1mbricos-cancelaci%C3%B3n/dp/B08HDKHSSN",
-        "image": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_UY218_.jpg",
+        "url": "https://www.amazon.com/-/es/Sony-ULT-WEAR-Auriculares-inal%C3%A1mbricos/dp/B0CWVX1GNX",
+        "image": "https://m.media-amazon.com/images/I/610DB8Cwm7L._AC_UY218_.jpg",
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 612117.09573138
+        "price_cop": 491128.11041714996
       }
     },
     "iPhone 15 128GB": {
       "history": [
-        {
-          "timestamp": "2026-09-23T03:58:52.633139",
-          "price": 1568057.70148932,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-10-02T17:38:55.023040",
           "price": 1522943.32649085,
@@ -784,11 +779,16 @@
           "timestamp": "2026-12-08T23:17:42.386131",
           "price": 1533353.4997077,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-09T10:24:52.425590",
+          "price": 1540587.641823,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
         "title": "Apple iPhone 15, 128GB, negro - desbloqueado (renovado prémium)",
-        "price": 438.35,
+        "price": 439.0,
         "original_price": null,
         "currency": "USD",
         "url": "https://www.amazon.com/-/es/Apple-iPhone-128GB-negro-desbloqueado/dp/B0CRJ13WM7",
@@ -796,7 +796,7 @@
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 1533353.4997077
+        "price_cop": 1540587.641823
       }
     }
   }
