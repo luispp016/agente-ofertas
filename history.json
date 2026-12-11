@@ -1,13 +1,8 @@
 {
-  "last_updated": "2026-12-10T02:38:06.506964",
+  "last_updated": "2026-12-11T05:32:09.936215",
   "products": {
     "Nintendo Switch OLED": {
       "history": [
-        {
-          "timestamp": "2026-10-09T05:18:23.429754",
-          "price": 631101.44331,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-10-10T05:03:05.365268",
           "price": 511377.803566,
@@ -252,11 +247,16 @@
           "timestamp": "2026-12-10T02:38:06.506964",
           "price": 657526.71579114,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-11T05:32:09.936215",
+          "price": 659921.5892041499,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
         "title": "Original Replacement OLED Black tablet Switch OLED Console (Bulk Packaging) (Renewed)",
-        "price": 187.98,
+        "price": 187.95,
         "original_price": null,
         "currency": "USD",
         "url": "https://www.amazon.com/-/es/Original-Replacement-Switch-Console-Packaging-Nintendo/dp/B0CTS9Y21L",
@@ -264,7 +264,7 @@
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 657526.71579114
+        "price_cop": 659921.5892041499
       }
     },
     "Sony WH-1000XM4": {
