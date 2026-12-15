@@ -1,13 +1,8 @@
 {
-  "last_updated": "2026-12-14T03:30:05.445977",
+  "last_updated": "2026-12-15T09:45:30.144442",
   "products": {
     "Nintendo Switch OLED": {
       "history": [
-        {
-          "timestamp": "2026-10-11T04:52:09.287830",
-          "price": 582570.36240171,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-10-12T21:04:12.792976",
           "price": 577215.94590582,
@@ -252,11 +247,16 @@
           "timestamp": "2026-12-13T04:03:52.656275",
           "price": 658756.982786,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-15T09:45:30.144442",
+          "price": 656737.84964865,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
         "title": "Original Replacement OLED Black tablet Switch OLED Console (Bulk Packaging) (Renewed)",
-        "price": 187.9,
+        "price": 187.95,
         "original_price": null,
         "currency": "USD",
         "url": "https://www.amazon.com/-/es/Original-Replacement-Switch-Console-Packaging-Nintendo/dp/B0CTS9Y21L",
@@ -264,16 +264,11 @@
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 658756.982786
+        "price_cop": 656737.84964865
       }
     },
     "Sony WH-1000XM4": {
       "history": [
-        {
-          "timestamp": "2026-10-10T05:03:05.365268",
-          "price": 517818.57463623,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-10-11T04:52:09.287830",
           "price": 517836.7258217101,
@@ -518,6 +513,11 @@
           "timestamp": "2026-12-14T03:30:05.445977",
           "price": 626639.658738,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-15T09:45:30.144442",
+          "price": 621970.402966,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
@@ -530,16 +530,11 @@
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 626639.658738
+        "price_cop": 621970.402966
       }
     },
     "iPhone 15 128GB": {
       "history": [
-        {
-          "timestamp": "2026-10-10T05:03:05.365268",
-          "price": 1517950.568813,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-10-10T17:07:50.422120",
           "price": 1535201.47826241,
@@ -784,19 +779,24 @@
           "timestamp": "2026-12-14T03:30:05.445977",
           "price": 1707311.4342593702,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-15T09:45:30.144442",
+          "price": 1607304.3014625302,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
-        "title": "Apple iPhone 15, 128GB, negro - desbloqueado (renovado prémium)",
-        "price": 484.97,
+        "title": "Apple iPhone 15, 128 GB, azul - desbloqueado (reacondicionado prémium)",
+        "price": 459.99,
         "original_price": null,
         "currency": "USD",
-        "url": "https://www.amazon.com/-/es/Apple-iPhone-128GB-negro-desbloqueado/dp/B0CRJ13WM7",
-        "image": "https://m.media-amazon.com/images/I/41xawTmtrjL._AC_UY218_.jpg",
+        "url": "https://www.amazon.com/-/es/Apple-iPhone-128-azul-reacondicionado/dp/B0CRJ1JNNS",
+        "image": "https://m.media-amazon.com/images/I/51fQUkGbMML._AC_UY218_.jpg",
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 1707311.4342593702
+        "price_cop": 1607304.3014625302
       }
     }
   }
