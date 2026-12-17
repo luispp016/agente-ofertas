@@ -1,13 +1,8 @@
 {
-  "last_updated": "2026-12-16T20:53:31.145276",
+  "last_updated": "2026-12-17T05:09:11.626628",
   "products": {
     "Nintendo Switch OLED": {
       "history": [
-        {
-          "timestamp": "2026-10-14T04:09:25.851061",
-          "price": 573315.65368076,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-10-16T16:19:41.414803",
           "price": 598668.18036993,
@@ -252,6 +247,11 @@
           "timestamp": "2026-12-16T20:53:31.145276",
           "price": 668914.07818284,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-17T05:09:11.626628",
+          "price": 666891.57440601,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
@@ -264,16 +264,11 @@
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 668914.07818284
+        "price_cop": 666891.57440601
       }
     },
     "Sony WH-1000XM4": {
       "history": [
-        {
-          "timestamp": "2026-10-13T19:02:50.327502",
-          "price": 511663.88060865004,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-10-16T16:19:41.414803",
           "price": 509500.09137393004,
@@ -518,28 +513,28 @@
           "timestamp": "2026-12-16T20:53:31.145276",
           "price": 626699.857448,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-17T05:09:11.626628",
+          "price": 449122.46405204997,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
-        "title": "Sony WH-1000XM4C (M4 2.ª generación) Auriculares inalámbricos con",
-        "price": 178.0,
+        "title": "Sony ULT WEAR WH-ULT900N Auriculares Noise Cancelling, Negro",
+        "price": 127.95,
         "original_price": null,
         "currency": "USD",
-        "url": "https://www.amazon.com/-/es/Sony-WH-1000XM4C-Auriculares-inal%C3%A1mbricos-Cancelaci%C3%B3n/dp/B0HFB8N519",
-        "image": "https://m.media-amazon.com/images/I/61j8fZkKeoL._AC_UY218_.jpg",
+        "url": "https://www.amazon.com/-/es/Sony-ULT-WEAR-Auriculares-inal%C3%A1mbricos/dp/B0CWVX1GNX",
+        "image": "https://m.media-amazon.com/images/I/610DB8Cwm7L._AC_UY218_.jpg",
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 626699.857448
+        "price_cop": 449122.46405204997
       }
     },
     "iPhone 15 128GB": {
       "history": [
-        {
-          "timestamp": "2026-10-11T04:52:09.287830",
-          "price": 1569693.58661013,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-10-12T21:04:12.792976",
           "price": 1554945.80638566,
@@ -784,6 +779,11 @@
           "timestamp": "2026-12-16T05:42:51.853709",
           "price": 1654734.07866284,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-17T05:09:11.626628",
+          "price": 1649730.88612601,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
@@ -796,7 +796,7 @@
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 1654734.07866284
+        "price_cop": 1649730.88612601
       }
     }
   }
