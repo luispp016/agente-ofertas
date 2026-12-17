@@ -1,13 +1,8 @@
 {
-  "last_updated": "2026-12-17T05:09:11.626628",
+  "last_updated": "2026-12-17T17:47:07.035642",
   "products": {
     "Nintendo Switch OLED": {
       "history": [
-        {
-          "timestamp": "2026-10-16T16:19:41.414803",
-          "price": 598668.18036993,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-10-18T03:44:08.490022",
           "price": 572872.79422543,
@@ -252,11 +247,16 @@
           "timestamp": "2026-12-17T05:09:11.626628",
           "price": 666891.57440601,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-17T17:47:07.035642",
+          "price": 631790.17041601,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
         "title": "Original Replacement OLED Black tablet Switch OLED Console (Bulk Packaging) (Renewed)",
-        "price": 189.99,
+        "price": 179.99,
         "original_price": null,
         "currency": "USD",
         "url": "https://www.amazon.com/-/es/Original-Replacement-Switch-Console-Packaging-Nintendo/dp/B0CTS9Y21L",
@@ -264,7 +264,7 @@
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 666891.57440601
+        "price_cop": 631790.17041601
       }
     },
     "Sony WH-1000XM4": {
@@ -525,7 +525,7 @@
         "price": 127.95,
         "original_price": null,
         "currency": "USD",
-        "url": "https://www.amazon.com/-/es/Sony-ULT-WEAR-Auriculares-inal%C3%A1mbricos/dp/B0CWVX1GNX",
+        "url": "https://www.amazon.com/-/es/Sony-WH-ULT900N-Auriculares-Cancelling-inal%C3%A1mbrico/dp/B0CWVX1GNX",
         "image": "https://m.media-amazon.com/images/I/610DB8Cwm7L._AC_UY218_.jpg",
         "store": "Amazon",
         "free_shipping": false,
@@ -535,11 +535,6 @@
     },
     "iPhone 15 128GB": {
       "history": [
-        {
-          "timestamp": "2026-10-12T21:04:12.792976",
-          "price": 1554945.80638566,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-10-13T19:02:50.327502",
           "price": 1535471.3566962,
@@ -784,19 +779,24 @@
           "timestamp": "2026-12-17T05:09:11.626628",
           "price": 1649730.88612601,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-17T17:47:07.035642",
+          "price": 1509325.27016601,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
-        "title": "Apple iPhone 15, 128GB, negro - desbloqueado (renovado prémium)",
-        "price": 469.99,
+        "title": "Apple iPhone 15 Plus, 128 GB, rosado, desbloqueado (reacondicionado)",
+        "price": 429.99,
         "original_price": null,
         "currency": "USD",
-        "url": "https://www.amazon.com/-/es/Apple-iPhone-128GB-negro-desbloqueado/dp/B0CRJ13WM7",
-        "image": "https://m.media-amazon.com/images/I/41xawTmtrjL._AC_UY218_.jpg",
+        "url": "https://www.amazon.com/-/es/Apple-iPhone-rosado-desbloqueado-reacondicionado/dp/B0CMSYHFCF",
+        "image": "https://m.media-amazon.com/images/I/61E3eOImi2L._AC_UY218_.jpg",
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 1649730.88612601
+        "price_cop": 1509325.27016601
       }
     }
   }
