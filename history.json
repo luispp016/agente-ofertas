@@ -1,13 +1,8 @@
 {
-  "last_updated": "2026-12-24T18:28:15.903375",
+  "last_updated": "2026-12-25T05:10:00.818067",
   "products": {
     "Nintendo Switch OLED": {
       "history": [
-        {
-          "timestamp": "2026-10-29T18:13:04.176059",
-          "price": 597879.4462644601,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-10-30T04:58:02.140675",
           "price": 601149.68048781,
@@ -252,6 +247,11 @@
           "timestamp": "2026-12-24T18:28:15.903375",
           "price": 650721.89887854,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-25T05:10:00.818067",
+          "price": 640183.7937647101,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
@@ -264,16 +264,11 @@
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 650721.89887854
+        "price_cop": 640183.7937647101
       }
     },
     "Sony WH-1000XM4": {
       "history": [
-        {
-          "timestamp": "2026-10-23T03:58:48.314793",
-          "price": 604798.24194335,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-10-23T16:43:36.541300",
           "price": 630429.333534,
@@ -518,6 +513,11 @@
           "timestamp": "2026-12-24T18:28:15.903375",
           "price": 445263.7411707,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-25T05:10:00.818067",
+          "price": 438052.92482055,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
@@ -530,16 +530,11 @@
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 445263.7411707
+        "price_cop": 438052.92482055
       }
     },
     "iPhone 15 128GB": {
       "history": [
-        {
-          "timestamp": "2026-10-23T03:58:48.314793",
-          "price": 1572921.18716733,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-10-23T16:43:36.541300",
           "price": 1528281.69597467,
@@ -784,19 +779,24 @@
           "timestamp": "2026-12-24T18:28:15.903375",
           "price": 1531157.4324165399,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-25T05:10:00.818067",
+          "price": 1609069.90337171,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
-        "title": "Samsung Galaxy A37 5G (2026), teléfono inteligente Android desbloqueado, 128GB, pantalla AMOLED, triple cámara, IP68, teléfono delgado, batería de 5000 mAh, versión estadounidense, garantía de 1 año",
-        "price": 439.99,
+        "title": "Apple iPhone 15, 128GB, negro - desbloqueado (renovado prémium)",
+        "price": 469.99,
         "original_price": null,
         "currency": "USD",
-        "url": "https://www.amazon.com/-/es/Samsung-A37-inteligente-desbloqueado-estadounidense/dp/B0GMKRFK8G",
-        "image": "https://m.media-amazon.com/images/I/51PfnB-QHxL._AC_UY218_.jpg",
+        "url": "https://www.amazon.com/-/es/Apple-iPhone-128GB-negro-desbloqueado/dp/B0CRJ13WM7",
+        "image": "https://m.media-amazon.com/images/I/41xawTmtrjL._AC_UY218_.jpg",
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 1531157.4324165399
+        "price_cop": 1609069.90337171
       }
     }
   }
