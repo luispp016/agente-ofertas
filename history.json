@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T05:08:22.995410",
+  "last_updated": "2026-12-26T17:29:21.943687",
   "products": {
     "Nintendo Switch OLED": {
       "history": [
@@ -255,12 +255,12 @@
         }
       ],
       "best_deal": {
-        "title": "Nintendo Switch Game Console - Black (HAC-001(-01) w/Blue & Red Joycon (Renewed)",
+        "title": "Nintendo Switch con Joy-Con Azul Neón y Rojo Neón (Reacondicionado)",
         "price": 230.99,
         "original_price": null,
         "currency": "USD",
-        "url": "https://www.amazon.com/-/es/Nintendo-Switch-Game-Console-HAC-001-Renewed/dp/B081XLG3JJ",
-        "image": "https://m.media-amazon.com/images/I/71qccaRKQVL._AC_UY218_.jpg",
+        "url": "https://www.amazon.com/-/es/Nintendo-Reacondicionado-port%C3%A1til-sobremesa-pantalla-multijugador/dp/B0BS9Y9L2Y",
+        "image": "https://m.media-amazon.com/images/I/51JWomRdglL._AC_UY218_.jpg",
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
@@ -269,11 +269,6 @@
     },
     "Sony WH-1000XM4": {
       "history": [
-        {
-          "timestamp": "2026-10-24T15:36:49.439639",
-          "price": 508746.29640906,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-10-25T03:52:18.061947",
           "price": 686898.152856,
@@ -518,11 +513,16 @@
           "timestamp": "2026-12-26T05:08:22.995410",
           "price": 425015.0905851,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-26T17:29:21.943687",
+          "price": 438589.2478455,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
         "title": "Sony ULT WEAR WH-ULT900N Auriculares Inalámbricos Over-Ear, Negro",
-        "price": 123.99,
+        "price": 127.95,
         "original_price": null,
         "currency": "USD",
         "url": "https://www.amazon.com/-/es/Sony-WH-ULT900N-Auriculares-Inal%C3%A1mbricos-Cancelaci%C3%B3n/dp/B0CWVX1GNX",
@@ -530,16 +530,11 @@
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 425015.0905851
+        "price_cop": 438589.2478455
       }
     },
     "iPhone 15 128GB": {
       "history": [
-        {
-          "timestamp": "2026-10-25T03:52:18.061947",
-          "price": 1586861.936459,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-10-25T15:47:34.156532",
           "price": 1777348.9705149,
@@ -784,19 +779,24 @@
           "timestamp": "2026-12-26T05:08:22.995410",
           "price": 2875938.8741099997,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-26T17:29:21.943687",
+          "price": 2380413.5777556,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
-        "title": "iPhone 17e / 256GB / Negro (desbloqueado)",
-        "price": 839.0,
+        "title": "Samsung Galaxy S25 Cell Phone, 128GB Smartphone, Unlocked Android, AI Night Mode Camera, Snapdragon 8 Elite Fast Processor, ProScaler Display, 4000mAh Battery, 2025, US 1 Yr Warranty, Silver Shadow",
+        "price": 694.44,
         "original_price": null,
         "currency": "USD",
-        "url": "https://www.amazon.com/-/es/iPhone-17e-256GB-Negro-desbloqueado/dp/B0GTC42JHY",
-        "image": "https://m.media-amazon.com/images/I/61JeL1OSX4L._AC_UY218_.jpg",
+        "url": "https://www.amazon.com/-/es/Samsung-SM-S931UZSAXAA/dp/B0DP3FP5P3",
+        "image": "https://m.media-amazon.com/images/I/61AeV7RJgYL._AC_UY218_.jpg",
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 2875938.8741099997
+        "price_cop": 2380413.5777556
       }
     }
   }
