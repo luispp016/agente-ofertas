@@ -1,13 +1,8 @@
 {
-  "last_updated": "2026-12-27T04:55:31.745220",
+  "last_updated": "2026-12-27T17:53:04.701789",
   "products": {
     "Nintendo Switch OLED": {
       "history": [
-        {
-          "timestamp": "2026-11-02T05:07:40.788167",
-          "price": 603299.98445589,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-11-03T05:53:25.008391",
           "price": 613211.15759535,
@@ -252,19 +247,24 @@
           "timestamp": "2026-12-27T04:55:31.745220",
           "price": 781364.68263203,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-27T17:53:04.701789",
+          "price": 644140.05921615,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
-        "title": "Nintendo Switch Lite - Turquoise",
-        "price": 227.99,
+        "title": "Original Replacement OLED Black tablet Switch OLED Console (Bulk Packaging) (Renewed)",
+        "price": 187.95,
         "original_price": null,
         "currency": "USD",
-        "url": "https://www.amazon.com/-/es/Nintendo-HDHSBAZAA-Switch-Lite-Turquoise/dp/B07V4GCFP9",
-        "image": "https://m.media-amazon.com/images/I/61owpat34dL._AC_UY218_.jpg",
+        "url": "https://www.amazon.com/-/es/Original-Replacement-Switch-Console-Packaging-Nintendo/dp/B0CTS9Y21L",
+        "image": "https://m.media-amazon.com/images/I/41WBcw6JTCL._AC_UY218_.jpg",
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 781364.68263203
+        "price_cop": 644140.05921615
       }
     },
     "Sony WH-1000XM4": {
