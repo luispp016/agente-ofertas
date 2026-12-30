@@ -1,13 +1,8 @@
 {
-  "last_updated": "2026-12-30T05:34:39.719802",
+  "last_updated": "2026-12-30T19:12:32.771310",
   "products": {
     "Nintendo Switch OLED": {
       "history": [
-        {
-          "timestamp": "2026-11-04T05:29:15.651856",
-          "price": 617815.27869201,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-11-04T19:31:10.592322",
           "price": 619103.80317961,
@@ -252,28 +247,28 @@
           "timestamp": "2026-12-28T05:25:01.585486",
           "price": 639529.4765611499,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-30T19:12:32.771310",
+          "price": 745085.612162,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
-        "title": "Original Replacement OLED Black tablet Switch OLED Console (Bulk Packaging) (Renewed)",
-        "price": 187.95,
+        "title": "Nintendo Switch Game Console - Black (HAC-001(-01) w/Blue & Red Joycon (Renewed)",
+        "price": 218.0,
         "original_price": null,
         "currency": "USD",
-        "url": "https://www.amazon.com/-/es/Original-Replacement-Switch-Console-Packaging-Nintendo/dp/B0CTS9Y21L",
-        "image": "https://m.media-amazon.com/images/I/41WBcw6JTCL._AC_UY218_.jpg",
+        "url": "https://www.amazon.com/-/es/Nintendo-Switch-Game-Console-HAC-001-Renewed/dp/B081XLG3JJ",
+        "image": "https://m.media-amazon.com/images/I/71qccaRKQVL._AC_UY218_.jpg",
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 639529.4765611499
+        "price_cop": 745085.612162
       }
     },
     "Sony WH-1000XM4": {
       "history": [
-        {
-          "timestamp": "2026-10-30T04:58:02.140675",
-          "price": 553687.99720281,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-11-01T05:07:05.576704",
           "price": 617006.8339911799,
@@ -518,11 +513,16 @@
           "timestamp": "2026-12-28T22:08:27.491470",
           "price": 595431.0354000301,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-30T19:12:32.771310",
+          "price": 580995.8862909101,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
         "title": "Sony WH-1000XM4 Auriculares inalámbricos con cancelación de ruido - Negro (renovado)",
-        "price": 174.99,
+        "price": 169.99,
         "original_price": null,
         "currency": "USD",
         "url": "https://www.amazon.com/-/es/Sony-WH-1000XM4-Auriculares-inal%C3%A1mbricos-cancelaci%C3%B3n/dp/B08HDKHSSN",
@@ -530,16 +530,11 @@
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 595431.0354000301
+        "price_cop": 580995.8862909101
       }
     },
     "iPhone 15 128GB": {
       "history": [
-        {
-          "timestamp": "2026-10-30T04:58:02.140675",
-          "price": 1578891.997281,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-11-01T17:45:47.502924",
           "price": 1577213.6331840798,
@@ -784,6 +779,11 @@
           "timestamp": "2026-12-28T22:08:27.491470",
           "price": 2362941.47221668,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2026-12-30T19:12:32.771310",
+          "price": 2373473.63536596,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
@@ -796,7 +796,7 @@
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 2362941.47221668
+        "price_cop": 2373473.63536596
       }
     }
   }
