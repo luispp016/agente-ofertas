@@ -1,13 +1,8 @@
 {
-  "last_updated": "2027-01-01T05:56:00.045517",
+  "last_updated": "2027-01-01T19:35:51.529275",
   "products": {
     "Nintendo Switch OLED": {
       "history": [
-        {
-          "timestamp": "2026-11-04T19:31:10.592322",
-          "price": 619103.80317961,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-11-05T05:49:21.946357",
           "price": 616228.5095352,
@@ -252,28 +247,28 @@
           "timestamp": "2026-12-30T19:12:32.771310",
           "price": 745085.612162,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2027-01-01T19:35:51.529275",
+          "price": 776030.47993146,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
-        "title": "Nintendo Switch Game Console - Black (HAC-001(-01) w/Blue & Red Joycon (Renewed)",
-        "price": 218.0,
+        "title": "Nintendo Switch con Joy-Con Azul Neón y Rojo Neón (Reacondicionado)",
+        "price": 223.99,
         "original_price": null,
         "currency": "USD",
-        "url": "https://www.amazon.com/-/es/Nintendo-Switch-Game-Console-HAC-001-Renewed/dp/B081XLG3JJ",
-        "image": "https://m.media-amazon.com/images/I/71qccaRKQVL._AC_UY218_.jpg",
+        "url": "https://www.amazon.com/-/es/Nintendo-Reacondicionado-port%C3%A1til-sobremesa-pantalla-multijugador/dp/B0BS9Y9L2Y",
+        "image": "https://m.media-amazon.com/images/I/51JWomRdglL._AC_UY218_.jpg",
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 745085.612162
+        "price_cop": 776030.47993146
       }
     },
     "Sony WH-1000XM4": {
       "history": [
-        {
-          "timestamp": "2026-11-01T05:07:05.576704",
-          "price": 617006.8339911799,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-11-01T17:45:47.502924",
           "price": 683109.05852616,
@@ -518,28 +513,28 @@
           "timestamp": "2026-12-30T19:12:32.771310",
           "price": 580995.8862909101,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2027-01-01T19:35:51.529275",
+          "price": 685986.137892,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
-        "title": "Sony WH-1000XM4 Auriculares inalámbricos con cancelación de ruido - Negro (renovado)",
-        "price": 169.99,
+        "title": "Sony WH-1000XM4C (M4 2.ª generación) Auriculares inalámbricos con",
+        "price": 198.0,
         "original_price": null,
         "currency": "USD",
-        "url": "https://www.amazon.com/-/es/Sony-WH-1000XM4-Auriculares-inal%C3%A1mbricos-cancelaci%C3%B3n/dp/B08HDKHSSN",
-        "image": "https://m.media-amazon.com/images/I/71o8Q5XJS5L._AC_UY218_.jpg",
+        "url": "https://www.amazon.com/-/es/Sony-WH-1000XM4C-Auriculares-inal%C3%A1mbricos-Cancelaci%C3%B3n/dp/B0HFB8N519",
+        "image": "https://m.media-amazon.com/images/I/61j8fZkKeoL._AC_UY218_.jpg",
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 580995.8862909101
+        "price_cop": 685986.137892
       }
     },
     "iPhone 15 128GB": {
       "history": [
-        {
-          "timestamp": "2026-11-01T17:45:47.502924",
-          "price": 1577213.6331840798,
-          "store": "Amazon"
-        },
         {
           "timestamp": "2026-11-02T05:07:40.788167",
           "price": 1580027.30465256,
@@ -784,19 +779,24 @@
           "timestamp": "2026-12-30T19:12:32.771310",
           "price": 2373473.63536596,
           "store": "Amazon"
+        },
+        {
+          "timestamp": "2027-01-01T19:35:51.529275",
+          "price": 1612032.77828166,
+          "store": "Amazon"
         }
       ],
       "best_deal": {
-        "title": "Samsung Galaxy S25 Cell Phone, 128GB Smartphone, Unlocked Android, AI Night Mode Camera, Snapdragon 8 Elite Fast Processor, ProScaler Display, 4000mAh Battery, 2025, US 1 Yr Warranty, Silver Shadow",
-        "price": 694.44,
+        "title": "Apple iPhone 15, 128GB, negro - desbloqueado (renovado prémium)",
+        "price": 465.29,
         "original_price": null,
         "currency": "USD",
-        "url": "https://www.amazon.com/-/es/Samsung-SM-S931UZSAXAA/dp/B0DP3FP5P3",
-        "image": "https://m.media-amazon.com/images/I/61AeV7RJgYL._AC_UY218_.jpg",
+        "url": "https://www.amazon.com/-/es/Apple-iPhone-128GB-negro-desbloqueado/dp/B0CRJ13WM7",
+        "image": "https://m.media-amazon.com/images/I/41xawTmtrjL._AC_UY218_.jpg",
         "store": "Amazon",
         "free_shipping": false,
         "condition": "new",
-        "price_cop": 2373473.63536596
+        "price_cop": 1612032.77828166
       }
     }
   }
